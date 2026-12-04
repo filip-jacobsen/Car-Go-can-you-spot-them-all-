@@ -4,7 +4,7 @@
         "brand": "Porsche",
         "model": "918 Spyder",
         "year": 2015,
-        "price": 845000,
+        "price_usd": 845000,
         "specs": {
             "engine": "4.6L V8 + 2 Electric Motors",
             "horsepower": 875,
@@ -21,7 +21,7 @@
         "brand": "Ferrari",
         "model": "LaFerrari",
         "year": 2015,
-        "price": 1400000,
+        "price_usd": 1400000,
         "specs": {
             "engine": "6.3L V12 + Electric Motor",
             "horsepower": 950,
@@ -38,7 +38,7 @@
         "brand": "McLaren",
         "model": "P1",
         "year": 2015,
-        "price": 1200000,
+        "price_usd": 1200000,
         "specs": {
             "engine": "3.8L V8 + Electric Motor",
             "horsepower": 891,
