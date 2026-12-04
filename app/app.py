@@ -4,7 +4,6 @@ from flask import Flask, jsonify, render_template, request
 
 app = Flask(__name__)
 
-# Load car data from JSON file
 def load_cars():
     with open(Path("data/cars.json")) as f:
         return json.load(f)
@@ -17,7 +16,5 @@ def home():
 def get_cars():
     return jsonify(load_cars())
 
-
 if __name__ == "__main__":
-    app.run(debug=True)
-
+    app.run(host="0.0.0.0", port=5000, debug=True)

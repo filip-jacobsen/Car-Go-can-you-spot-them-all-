@@ -1,0 +1,19 @@
+[project]
+name = "car-go"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "filip-jacobsen", email = "fija0001@stud.kea.dk" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "flask>=3.1.3",
+]
+
+[project.scripts]
+car-go = "car_go:main"
+
+
+[tool.uv]
+package = false
