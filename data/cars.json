@@ -1,0 +1,53 @@
+[
+    {
+        "id": "Porsche-918-Spyder",
+        "brand": "Porsche",
+        "model": "918 Spyder",
+        "year": 2015,
+        "price": 845000,
+        "specs": {
+            "engine": "4.6L V8 + 2 Electric Motors",
+            "horsepower": 875,
+            "top_speed_kmh": 345,
+            "acceleration_0-100": 2.6
+        },
+        "drivetrain": "All-Wheel Drive, hybrid",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.ultimatespecs.com/car-specs/Porsche/66016/Porsche-918-Spyder-.html"
+    },
+    {
+        "id": "Ferrari-LaFerrari",
+        "brand": "Ferrari",
+        "model": "LaFerrari",
+        "year": 2015,
+        "price": 1400000,
+        "specs": {
+            "engine": "6.3L V12 + Electric Motor",
+            "horsepower": 950,
+            "top_speed_kmh": 350,
+            "acceleration_0-100": 3.0
+        },
+        "drivetrain": "Rear-Wheel Drive, hybrid",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.ultimatespecs.com/car-specs/Ferrari/14872/Ferrari-La-Ferrari-F70-F150-HY-KERS-System-963HP.html"
+    },
+    {
+        "id": "McLaren-P1",
+        "brand": "McLaren",
+        "model": "P1",
+        "year": 2015,
+        "price": 1200000,
+        "specs": {
+            "engine": "3.8L V8 + Electric Motor",
+            "horsepower": 891,
+            "top_speed_kmh": 350,
+            "acceleration_0-100": 2.8
+        },
+        "drivetrain": "Rear-Wheel Drive, hybrid",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.ultimatespecs.com/car-specs/McLaren/139941/McLaren-P1-38-V8.html"
+    }
+]
