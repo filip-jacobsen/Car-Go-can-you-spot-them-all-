@@ -4,8 +4,13 @@ from flask import Flask, jsonify, render_template, request
 
 app = Flask(__name__)
 
+
+DATA_FILE = Path(__file__).parent / "data" / "cars.json"
+
+SORTABLE_FIELDS = ("brand", "model", "year", "top_speed_kmh")
+
 def load_cars():
-    with open(Path("data/cars.json")) as f:
+    with open(DATA_FILE, "r", encoding="utf-8") as f:
         return json.load(f)
 
 @app.route("/")
@@ -14,7 +19,29 @@ def home():
 
 @app.route("/api/cars")
 def get_cars():
-    return jsonify(load_cars())
+    cars = load_cars()
+
+    brand = request.args.get("brand")
+    if brand:
+        cars = [car for car in cars if car["brand"].lower() == brand.lower()]
+
+    sort_by = request.args.get("sort")
+    if sort_by in SORTABLE_FIELDS:
+            reverse = request.args.get("order") == "desc"
+            with_value = [car for car in cars if car.get(sort_by) is not None]
+            without_value = [car for car in cars if car.get(sort_by) is None]
+            with_value.sort(key=lambda x: x[sort_by], reverse=reverse)
+            cars = with_value + without_value   
+
+    return jsonify(cars)
+
+@app.route("/api/cars/<car_id>")
+def get_Car(car_id):
+     for car in load_cars():
+          if car["id"] == car_id:
+               return jsonify(car)
+          return jsonify({"error": "Car not found"}), 404
+     
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
