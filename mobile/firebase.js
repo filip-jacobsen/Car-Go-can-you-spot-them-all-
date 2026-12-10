@@ -4,8 +4,9 @@ import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
 
+// setting up .env file to store firebase api key and other sensitive information
 const firebaseConfig = {
-  apiKey: "AIzaSyDNfBe1Mi-XWk-RGy-unW7aIzhjhAcMy2E",
+  apiKey: process.env.FIREBASE_API_KEY,
   authDomain: "test-33bb1.firebaseapp.com",
   projectId: "test-33bb1",
   storageBucket: "test-33bb1.firebasestorage.app",
