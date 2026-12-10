@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
-import { ScrollView, Text, View } from "react-native";
 import { API_URL } from "../config";
+import { Linking, Pressable, ScrollView, Text, View } from "react-native";
+import { addDoc, collection, serverTimestamp } from "firebase/firestore";
+import { database } from "../firebase";
 
 // One row in the stats list. Missing values show a dash instead of crashing.
 function Row({ label, value }) {
@@ -16,6 +18,8 @@ export default function CarDetailScreen({ route }) {
   const { carId } = route.params;
   const [car, setCar] = useState(null);
   const [error, setError] = useState(null);
+  const [message, setMessage] = useState("");
+
 
   useEffect(() => {
     fetch(`${API_URL}/api/cars/${carId}`)
@@ -30,6 +34,20 @@ export default function CarDetailScreen({ route }) {
   if (error) return <Text style={{ color: "#fff", padding: 16 }}>Could not load car: {error}</Text>;
   if (!car) return <Text style={{ color: "#fff", padding: 16 }}>Loading...</Text>;
 
+  async function spotCar() {
+  try {
+    await addDoc(collection(database, "spots"), {
+      carId: car.id,
+      brand: car.brand,
+      model: car.model,
+      spottedAt: serverTimestamp(),
+    });
+    setMessage("Spotted! Saved to your collection.");
+  } catch (e) {
+    setMessage("Could not save: " + e.message);
+  }
+}
+
   return (
     <ScrollView style={{ flex: 1, backgroundColor: "#111" }} contentContainerStyle={{ padding: 16 }}>
       <Text style={{ color: "#aaa" }}>{car.brand}</Text>
@@ -42,6 +60,14 @@ export default function CarDetailScreen({ route }) {
     <Row label="Drivetrain" value={car.drivetrain} />
     <Row label="Price" value={car.price_usd ? "$" + car.price_usd.toLocaleString() : null} />
     <Row label="Rarity" value={car.rarity} />
+
+    <Pressable
+  onPress={spotCar}
+  style={{ backgroundColor: "#2e7d32", padding: 14, borderRadius: 10, marginTop: 24, alignItems: "center" }}
+>
+  <Text style={{ color: "#fff", fontWeight: "bold" }}>Spot this car</Text>
+</Pressable>
+<Text style={{ color: "#aaa", marginTop: 12 }}>{message}</Text>
     </ScrollView>
   );
 }
