@@ -5,7 +5,7 @@ from flask import Flask, jsonify, render_template, request
 app = Flask(__name__)
 
 
-DATA_FILE = Path(__file__).parent / "data" / "cars.json"
+DATA_FILE = Path(__file__).parent.parent / "data" / "cars.json"
 
 SORTABLE_FIELDS = ("brand", "model", "year", "top_speed_kmh")
 
