@@ -37,10 +37,10 @@ def get_cars():
 
 @app.route("/api/cars/<car_id>")
 def get_Car(car_id):
-     for car in load_cars():
-          if car["id"] == car_id:
-               return jsonify(car)
-          return jsonify({"error": "Car not found"}), 404
+    for car in load_cars():
+        if car["id"] == car_id:
+            return jsonify(car)
+    return jsonify({"error": "Car not found"}), 404
      
 
 if __name__ == "__main__":

@@ -1,0 +1,47 @@
+import { useEffect, useState } from "react";
+import { ScrollView, Text, View } from "react-native";
+import { API_URL } from "../config";
+
+// One row in the stats list. Missing values show a dash instead of crashing.
+function Row({ label, value }) {
+  return (
+    <View style={{ flexDirection: "row", justifyContent: "space-between", paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: "#2a2a2a" }}>
+      <Text style={{ color: "#aaa" }}>{label}</Text>
+      <Text style={{ color: "#fff" }}>{value ?? "-"}</Text>
+    </View>
+  );
+}
+
+export default function CarDetailScreen({ route }) {
+  const { carId } = route.params;
+  const [car, setCar] = useState(null);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    fetch(`${API_URL}/api/cars/${carId}`)
+      .then((r) => {
+        if (!r.ok) throw new Error("Server returned " + r.status);
+        return r.json();
+      })
+      .then(setCar)
+      .catch((e) => setError(e.message));
+  }, [carId]);
+
+  if (error) return <Text style={{ color: "#fff", padding: 16 }}>Could not load car: {error}</Text>;
+  if (!car) return <Text style={{ color: "#fff", padding: 16 }}>Loading...</Text>;
+
+  return (
+    <ScrollView style={{ flex: 1, backgroundColor: "#111" }} contentContainerStyle={{ padding: 16 }}>
+      <Text style={{ color: "#aaa" }}>{car.brand}</Text>
+      <Text style={{ color: "#fff", fontSize: 28, fontWeight: "bold", marginBottom: 16 }}>{car.model}</Text>
+
+    <Row label="Engine" value={car.specs?.engine} />
+    <Row label="Horsepower" value={car.specs?.horsepower ? car.specs.horsepower + " hp" : null} />
+    <Row label="Top speed" value={car.specs?.top_speed_kmh ? car.specs.top_speed_kmh + " km/h" : null} />
+    <Row label="0-100 km/h" value={car.specs?.["acceleration_0-100"] ? car.specs["acceleration_0-100"] + " s" : null} />
+    <Row label="Drivetrain" value={car.drivetrain} />
+    <Row label="Price" value={car.price_usd ? "$" + car.price_usd.toLocaleString() : null} />
+    <Row label="Rarity" value={car.rarity} />
+    </ScrollView>
+  );
+}
