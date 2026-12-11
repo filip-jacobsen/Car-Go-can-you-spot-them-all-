@@ -5,3 +5,4 @@ __pycache__/
 *.pyc
 serviceAccountKey.json
 firebase-key*.json
+data/raw/

@@ -1,10 +1,9 @@
 import { useEffect, useState } from "react";
 import { API_URL } from "../config";
 import { Linking, Pressable, ScrollView, Text, View } from "react-native";
-import { addDoc, collection, serverTimestamp } from "firebase/firestore";
+import { doc, getDoc, serverTimestamp, setDoc } from "firebase/firestore";
 import { database } from "../firebase";
 
-// One row in the stats list. Missing values show a dash instead of crashing.
 function Row({ label, value }) {
   return (
     <View style={{ flexDirection: "row", justifyContent: "space-between", paddingVertical: 8, borderBottomWidth: 1, borderBottomColor: "#2a2a2a" }}>
@@ -19,32 +18,47 @@ export default function CarDetailScreen({ route }) {
   const [car, setCar] = useState(null);
   const [error, setError] = useState(null);
   const [message, setMessage] = useState("");
+  const [spot, setSpot] = useState(null);
 
 
   useEffect(() => {
     fetch(`${API_URL}/api/cars/${carId}`)
-      .then((r) => {
-        if (!r.ok) throw new Error("Server returned " + r.status);
-        return r.json();
-      })
-      .then(setCar)
-      .catch((e) => setError(e.message));
+    .then((r) => {
+      if (!r.ok) throw new Error("Server returned " + r.status);
+      return r.json();
+    })
+    .then(setCar)
+    .catch((e) => setError(e.message));
+  }, [carId]); 
+
+
+  useEffect(() => {
+    getDoc(doc(database, "spots", carId))
+    .then((snap) => {
+      if (snap.exists()) setSpot(snap.data());
+    })
+    .catch((e) => setMessage("Could not check spot: " + e.message));
   }, [carId]);
 
   if (error) return <Text style={{ color: "#fff", padding: 16 }}>Could not load car: {error}</Text>;
   if (!car) return <Text style={{ color: "#fff", padding: 16 }}>Loading...</Text>;
 
+
   async function spotCar() {
+  if (spot) return;
   try {
-    await addDoc(collection(database, "spots"), {
-      carId: car.id,
-      brand: car.brand,
-      model: car.model,
-      spottedAt: serverTimestamp(),
-    });
+    const ref = doc(database, "spots", car.id);
+    const existing = await getDoc(ref);
+    if (existing.exists()) {
+      setSpot(existing.data());
+      return;
+    }
+    const data = { carId: car.id, brand: car.brand, model: car.model, spottedAt: serverTimestamp() };
+    await setDoc(ref, data);
+    setSpot(data);
     setMessage("Spotted! Saved to your collection.");
   } catch (e) {
-    setMessage("Could not save: " + e.message);
+    setMessage("could not save: " + e.message);
   }
 }
 
@@ -63,9 +77,12 @@ export default function CarDetailScreen({ route }) {
 
     <Pressable
   onPress={spotCar}
-  style={{ backgroundColor: "#2e7d32", padding: 14, borderRadius: 10, marginTop: 24, alignItems: "center" }}
+  disabled={!!spot}
+  style={{ backgroundColor: spot ? '#444' : "#2e7d32", padding: 14, borderRadius: 10, marginTop: 24, alignItems: "center" }}
 >
-  <Text style={{ color: "#fff", fontWeight: "bold" }}>Spot this car</Text>
+  <Text style={{ color: "#fff", fontWeight: "bold" }}>
+    {spot ? "Spotted ✔" : "Spot this car"}
+  </Text>
 </Pressable>
 <Text style={{ color: "#aaa", marginTop: 12 }}>{message}</Text>
     </ScrollView>
