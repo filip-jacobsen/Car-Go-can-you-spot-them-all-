@@ -41,6 +41,30 @@ def get_Car(car_id):
         if car["id"] == car_id:
             return jsonify(car)
     return jsonify({"error": "Car not found"}), 404
+
+
+
+
+CITIES_FILE = Path(__file__).parent.parent / "data" / "cities.json"
+
+def load_cities():
+    with open(CITIES_FILE, encoding="utf-8") as f:
+        return json.load(f)
+
+CITIES = load_cities()
+
+def find_cities(query, cities, limit=8):
+    query = query.strip().lower()
+    if len(query) < 2:
+        return []
+    matches = [
+        city for city in cities if city["name"].lower().startswith(query) or city["ascii"].lower().startswith(query)
+    ]
+    return matches[:limit]
+
+@app.route("/api/cities")
+def search_cities():
+    return jsonify(find_cities(request.args.get("q", ""), CITIES))
      
 
 if __name__ == "__main__":
