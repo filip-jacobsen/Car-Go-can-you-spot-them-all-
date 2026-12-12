@@ -1,6 +1,7 @@
 import json
 from pathlib import Path
 from flask import Flask, jsonify, render_template, request
+from stats import calculate_stats
 
 app = Flask(__name__)
 
@@ -41,6 +42,16 @@ def get_Car(car_id):
         if car["id"] == car_id:
             return jsonify(car)
     return jsonify({"error": "Car not found"}), 404
+
+
+@app.route("/api/stats", methods=["POST"])
+def get_stats():
+    body = request.get_json(silent=True)
+    if not isinstance(body, dict) or not isinstance(body.get("spotted"), list):
+        return jsonify({'error": "expected JSON like {"spotted": ["car-id"]}'}), 400
+    if not all(isinstance(i, str) for i in body["spotted"]):
+        return jsonify({"error": "All ids must be strings"}), 400
+    return jsonify(calculate_stats(load_cars(), body["spotted"]))
 
 
 

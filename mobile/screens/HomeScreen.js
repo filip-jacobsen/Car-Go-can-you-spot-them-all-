@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
-import { FlatList, Pressable, Text, View } from "react-native";
+import { FlatList, Image, Pressable, Text, View } from "react-native";
 import { useFocusEffect } from "@react-navigation/native";
 import { Ionicons } from "@expo/vector-icons";
 import { collection, getDocs } from "firebase/firestore";
@@ -10,6 +10,7 @@ export default function HomeScreen({ navigation }) {
   const [cars, setCars] = useState([]);
   const [spottedIds, setSpottedIds] = useState(new Set());
   const [status, setStatus] = useState("Loading...");
+  const [stats, setStats] = useState(null);
 
   useEffect(() => {
     fetch(`${API_URL}/api/cars?sort=brand`)
@@ -21,23 +22,37 @@ export default function HomeScreen({ navigation }) {
       .catch((e) => setStatus("Could not load cars: " + e.message));
   }, []);
 
-
   useFocusEffect(
-    useCallback(() => {
-      getDocs(collection(database, "spots"))
-        .then((snap) => setSpottedIds(new Set(snap.docs.map((d) => d.id))))
-        .catch((e) => setStatus("Could not load spots: " + e.message));
-    }, [])
-  );
-
-  const spottedCount = cars.filter((c) => spottedIds.has(c.id)).length;
-  const percent = cars.length ? Math.round((spottedCount / cars.length) * 100) : 0;
+  useCallback(() => {
+    getDocs(collection(database, "spots"))
+      .then(async (snap) => {
+        const ids = snap.docs.map((d) => d.id);
+        setSpottedIds(new Set(ids));
+        const r = await fetch(`${API_URL}/api/stats`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ spotted: ids }),
+        });
+        if (!r.ok) throw new Error("Stats returned " + r.status);
+        setStats(await r.json());
+      })
+      .catch((e) => setStatus("Could not load spots: " + e.message));
+  }, [])
+);
 
   return (
     <View style={{ flex: 1, backgroundColor: "#111" }}>
-      <Text style={{ color: "#aaa", padding: 12 }}>
-        {cars.length ? `${spottedCount}/${cars.length} spotted (${percent}%)` : status}
-      </Text>
+      <View style={{ padding: 12 }}>
+        <Text style={{ color: "#fff", fontWeight: "bold" }}>
+          {stats ? `${stats.spotted}/${stats.total} spotted (${stats.percent}%)` : status}
+        </Text>
+        {stats?.brands.map((b) => (
+          <Text key={b.brand} style={{ color: "#aaa", marginTop: 2 }}>
+            {b.brand}: {b.spotted}/{b.total} ({b.percent}%)
+          </Text>
+        ))}
+      </View>
+
       <FlatList
         data={cars}
         keyExtractor={(car) => car.id}
@@ -48,16 +63,27 @@ export default function HomeScreen({ navigation }) {
             <Pressable
               onPress={() => navigation.navigate("CarDetail", { carId: item.id })}
               style={{
-                flex: 1, margin: 8, padding: 12, borderRadius: 10,
+                flex: 1, margin: 8, borderRadius: 10, overflow: "hidden",
                 backgroundColor: "#1e1e1e",
                 borderWidth: 2, borderColor: spotted ? "#2e7d32" : "#333",
               }}
             >
+              {item.image ? (
+                <Image
+                  source={{ uri: `${API_URL}/static/cars/${item.image}` }}
+                  style={{ width: "100%", aspectRatio: 16 / 10 }}
+                  resizeMode="cover"
+                />
+              ) : (
+                <View style={{ width: "100%", aspectRatio: 16 / 10, backgroundColor: "#2a2a2a" }} />
+              )}
               {spotted ? (
-                <Ionicons name="checkmark-circle" size={20} color="#4caf50" style={{ position: "absolute", top: 8, right: 8 }} />
+                <Ionicons name="checkmark-circle" size={22} color="#4caf50" style={{ position: "absolute", top: 8, right: 8 }} />
               ) : null}
-              <Text style={{ color: "#aaa" }}>{item.brand}</Text>
-              <Text style={{ color: "#fff", fontWeight: "bold" }}>{item.model}</Text>
+              <View style={{ padding: 10 }}>
+                <Text style={{ color: "#aaa", fontSize: 12 }}>{item.brand}</Text>
+                <Text style={{ color: "#fff", fontWeight: "bold" }}>{item.model}</Text>
+              </View>
             </Pressable>
           );
         }}
