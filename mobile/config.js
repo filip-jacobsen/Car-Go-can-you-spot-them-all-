@@ -1,1 +1,1 @@
-export const API_URL = "http://192.168.1.196:5000"; // (replace the 10.128.66.66 with your own ip adress)
+export const API_URL = "http://10.128.66.66:5000"; // (replace the 10.128.66.66 with your own ip adress)
