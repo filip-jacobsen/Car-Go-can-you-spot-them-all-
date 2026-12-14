@@ -14,7 +14,10 @@
         "drivetrain": "All-Wheel Drive, hybrid",
         "type": "hypercar",
         "rarity": "legendary",
-        "source": "https://www.ultimatespecs.com/car-specs/Porsche/66016/Porsche-918-Spyder-.html"
+        "source": "https://www.ultimatespecs.com/car-specs/Porsche/66016/Porsche-918-Spyder-.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
     },
     {
         "id": "Ferrari-LaFerrari",
@@ -31,7 +34,10 @@
         "drivetrain": "Rear-Wheel Drive, hybrid",
         "type": "hypercar",
         "rarity": "legendary",
-        "source": "https://www.ultimatespecs.com/car-specs/Ferrari/14872/Ferrari-La-Ferrari-F70-F150-HY-KERS-System-963HP.html"
+        "source": "https://www.ultimatespecs.com/car-specs/Ferrari/14872/Ferrari-La-Ferrari-F70-F150-HY-KERS-System-963HP.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
     },
     {
         "id": "McLaren-P1",
@@ -48,6 +54,435 @@
         "drivetrain": "Rear-Wheel Drive, hybrid",
         "type": "hypercar",
         "rarity": "legendary",
-        "source": "https://www.ultimatespecs.com/car-specs/McLaren/139941/McLaren-P1-38-V8.html"
+        "source": "https://www.ultimatespecs.com/car-specs/McLaren/139941/McLaren-P1-38-V8.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Bugatti-Chiron",
+        "brand": "Bugatti",
+        "model": "Chiron",
+        "year": 2016,
+        "price_usd": 2600000,
+        "specs": {
+            "engine": "8.0L W16",
+            "horsepower": 1480,
+            "top_speed_kmh": 420,
+            "acceleration_0-100": 2.5
+        },
+        "drivetrain": "All-Wheel Drive",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.ultimatespecs.com/car-specs/Bugatti/105774/Bugatti-Chiron-.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+
+    },
+    {
+        "id": "Bugatti-Veyron-16-4",
+        "brand": "Bugatti",
+        "model": "Veyron 16.4",
+        "year": 2005,
+        "price_usd": 1250000,
+        "specs": {
+            "engine": "8.0L W16",
+            "horsepower": 987,
+            "top_speed_kmh": 407,
+            "acceleration_0-100": 2.5
+        },
+        "drivetrain": "All-Wheel Drive",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.ultimatespecs.com/car-specs/Bugatti/1663/Bugatti-EB-164-Veyron.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Chevrolet-Corvette-Stingray",
+        "brand": "Chevrolet",
+        "model": "Corvette C8",
+        "year": 2020,
+        "price_usd": 60000,
+        "specs": {
+            "engine": "6.2L V8",
+            "horsepower": 488,
+            "top_speed_kmh": 312,
+            "acceleration_0-100": 3.0
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "sports car",
+        "rarity": "uncommon",
+        "source": "https://www.ultimatespecs.com/car-specs/Chevrolet/140934/Chevrolet-Corvette-C8-Stingray-62-V8.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Lamborghini-Aventador-SVJ",
+        "brand": "Lamborghini",
+        "model": "Aventador SVJ",
+        "year": 2019,
+        "price_usd": 517770,
+        "specs": {
+            "engine": "6.5L V12",
+            "horsepower": 760,
+            "top_speed_kmh": 350,
+            "acceleration_0-100": 2.8
+        },
+        "drivetrain": "All-Wheel Drive",
+        "type": "supercar",
+        "rarity": "epic",
+        "source": "https://www.ultimatespecs.com/car-specs/Lamborghini/131142/Lamborghini-Aventador-SVJ.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Ferrari-F40",
+        "brand": "Ferrari",
+        "model": "F40",
+        "year": 1987,
+        "price_usd": 1000000,
+        "specs": {
+            "engine": "2.9L Twin-Turbo V8",
+            "horsepower": 471,
+            "top_speed_kmh": 324,
+            "acceleration_0-100": 4.1
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "supercar",
+        "rarity": "mythical",
+        "source": "https://www.ultimatespecs.com/car-specs/Ferrari/17162/Ferrari-F40-.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "McLaren-F1",
+        "brand": "McLaren",
+        "model": "F1",
+        "year": 1992,
+        "price_usd": 2000000,
+        "specs": {
+            "engine": "6.1L V12",
+            "horsepower": 618,
+            "top_speed_kmh": 387,
+            "acceleration_0-100": 3.4
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "hypercar",
+        "rarity": "mythical",
+        "source": "https://www.ultimatespecs.com/car-specs/McLaren/18418/McLaren-F1-.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Koenigsegg-Agera-RS",
+        "brand": "Koenigsegg",
+        "model": "Agera RS",
+        "year": 2017,
+        "price_usd": 2500000,
+        "specs": {
+            "engine": "5.0L Twin-Turbo V8",
+            "horsepower": 1004,
+            "top_speed_kmh": 400,
+            "acceleration_0-100": 3.2
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.ultimatespecs.com/car-specs/Koenigsegg/71782/Koenigsegg-Agera-RS.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Aston-Martin-DBS-Superleggera",
+        "brand": "Aston Martin",
+        "model": "DBS Superleggera",
+        "year": 2019,
+        "price_usd": 316300,
+        "specs": {
+            "engine": "5.2L Twin-Turbo V12",
+            "horsepower": 715,
+            "top_speed_kmh": 338,
+            "acceleration_0-100": 3.4
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "supercar",
+        "rarity": "epic",
+        "source": "https://www.ultimatespecs.com/car-specs/Aston-Martin/119535/Aston-Martin-DBS-Superleggera-52-V12.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Pagani-Huayra-BC",
+        "brand": "Pagani",
+        "model": "Huayra BC",
+        "year": 2017,
+        "price_usd": 3000000,
+        "specs": {
+            "engine": "6.0L Twin-Turbo V12",
+            "horsepower": 754,
+            "top_speed_kmh": 383,
+            "acceleration_0-100": 2.8
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.pagani.com/huayra-bc/",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Lamborghini-Huracan-EVO-Sterrato",
+        "brand": "Lamborghini",
+        "model": "Huracan Sterrato",
+        "year": 2023,
+        "price_usd": 280000,
+        "specs": {
+            "engine": "5.2L V10",
+            "horsepower": 602,
+            "top_speed_kmh": 260,
+            "acceleration_0-100": 3.4
+        },
+        "drivetrain": "All-Wheel Drive",
+        "type": "supercar",
+        "rarity": "epic",
+        "source": "https://www.ultimatespecs.com/car-specs/Lamborghini/134108/Lamborghini-Huracan-Evo-Sterrato-.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Rimac-Nevera",
+        "brand": "Rimac",
+        "model": "Nevera",
+        "year": 2021,
+        "price_usd": 2200000,
+        "specs": {
+            "engine": "4 Electric Motors",
+            "horsepower": 1914,
+            "top_speed_kmh": 412,
+            "acceleration_0-100": 1.8
+        },
+        "drivetrain": "All-Wheel Drive, electric",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.rimac-automobili.com/nevera/",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Toyota-GR-Yaris",
+        "brand": "Toyota",
+        "model": "GR Yaris",
+        "year": 2020,
+        "price_usd": 39000,
+        "specs": {
+            "engine": "1.6L Turbo 3-Cylinder",
+            "horsepower": 257,
+            "top_speed_kmh": 230,
+            "acceleration_0-100": 5.5
+        },
+        "drivetrain": "All-Wheel Drive",
+        "type": "hot hatch",
+        "rarity": "uncommon",
+        "source": "https://www.ultimatespecs.com/car-specs/Toyota/119544/Toyota-Yaris-GR-GR.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Ford-Mustang-Shelby-GT500",
+        "brand": "Ford",
+        "model": "Mustang Shelby GT500",
+        "year": 2020,
+        "price_usd": 74000,
+        "specs": {
+            "engine": "5.2L Supercharged V8",
+            "horsepower": 760,
+            "top_speed_kmh": 290,
+            "acceleration_0-100": 3.5
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "muscle car",
+        "rarity": "rare",
+        "source": "https://www.ultimatespecs.com/car-specs/Ford/117237/Ford-Mustang-6-2018-Fastback-Shelby-GT500.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Nissan-GT-R-Nismo",
+        "brand": "Nissan",
+        "model": "GT-R Nismo",
+        "year": 2018,
+        "price_usd": 210000,
+        "specs": {
+            "engine": "3.8L Twin-Turbo V6",
+            "horsepower": 600,
+            "top_speed_kmh": 315,
+            "acceleration_0-100": 2.8
+        },
+        "drivetrain": "All-Wheel Drive",
+        "type": "sports car",
+        "rarity": "rare",
+        "source": "https://www.ultimatespecs.com/car-specs/Nissan/115540/Nissan-GT-R-Nismo.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        
+        "id": "Chevrolet-Camaro-ZL1",
+        "brand": "Chevrolet",
+        "model": "Camaro ZL1",
+        "year": 2018,
+        "price_usd": 69000,
+        "specs": {
+            "engine": "6.2L Supercharged V8",
+            "horsepower": 650,
+            "top_speed_kmh": 318,
+            "acceleration_0-100": 3.7
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "muscle car",
+        "rarity": "rare",
+        "source": "https://fastestlaps.com/models/chevrolet-camaro-zl1-mk-vi",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Dodge-Challenger-SRT-Hellcat",
+        "brand": "Dodge",
+        "model": "Challenger SRT Hellcat",
+        "year": 2019,
+        "price_usd": 60000,
+        "specs": {
+            "engine": "6.2L Supercharged V8",
+            "horsepower": 717,
+            "top_speed_kmh": 320,
+            "acceleration_0-100": 3.6
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "muscle car",
+        "rarity": "uncommon",
+        "source": "https://www.ultimatespecs.com/car-specs/Dodge/133301/Dodge-Challenger-SRT-2019-Hellcat-Auto.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "BMW-M3-G80",
+        "brand": "BMW",
+        "model": "M3 G80",
+        "year": 2021,
+        "price_usd": 72000,
+        "specs": {
+            "engine": "3.0L Twin-Turbo Inline-6",
+            "horsepower": 473,
+            "top_speed_kmh": 250,
+            "acceleration_0-100": 4.2
+        },
+        "drivetrain": "Rear-Wheel Drive / All-Wheel Drive (M xDrive)",
+        "type": "sports sedan",
+        "rarity": "uncommon",
+        "source": "https://www.ultimatespecs.com/car-specs/BMW/123189/BMW-G80-M3-.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        
+        "id": "Audi-RS7-C8",
+        "brand": "Audi",
+        "model": "RS7",
+        "year": 2020,
+        "price_usd": 161000,
+        "specs": {
+            "engine": "4.0L Twin-Turbo V8",
+            "horsepower": 600,
+            "top_speed_kmh": 250,
+            "acceleration_0-100": 3.6
+        },
+        "drivetrain": "All-Wheel Drive (Quattro)",
+        "type": "sports sedan",
+        "rarity": "uncommon",
+        "source": "https://www.auto-data.net/en/audi-rs7-sportback-c8-4.0-tfsi-v8-600hp-quattro-tiptronic-mild-hybrid-37649",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        
+        "id": "Mercedes-AMG-G63-W463",
+        "brand": "Mercedes-Benz",
+        "model": "AMG G-Wagon",
+        "year": 2015,
+        "price_usd": 125000,
+        "specs": {
+            "engine": "4.0L Twin-Turbo V8",
+            "horsepower": 563,
+            "top_speed_kmh": 210,
+            "acceleration_0-100": 5.4
+        },
+        "drivetrain": "All-Wheel Drive",
+        "type": "luxury SUV",
+        "rarity": "uncommon",
+        "source": "https://www.ultimatespecs.com/car-specs/Mercedes-Benz/73414/Mercedes-Benz-G-Class-(W463-2016)-63-AMG.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        
+        "id": "Land-Rover-Range-Rover-SV-Autobiography",
+        "brand": "Land Rover",
+        "model": "Range Rover Autobiography",
+        "year": 2018,
+        "price_usd": 210000,
+        "specs": {
+            "engine": "5.0L Supercharged V8",
+            "horsepower": 557,
+            "top_speed_kmh": 225,
+            "acceleration_0-100": 5.4
+        },
+        "drivetrain": "All-Wheel Drive",
+        "type": "luxury SUV",
+        "rarity": "rare",
+        "source": "https://www.ultimatespecs.com/car-specs/Land-Rover/111489/Land-Rover-Range-Rover-2018-50-V8-Supercharged-SVAutobiography.html",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
+    },
+    {
+        "id": "Apollo-Intensa-Emozione",
+        "brand": "Apollo",
+        "model": "Intensa Emozione",
+        "year": 2017,
+        "price_usd": 2700000,
+        "specs": {
+            "engine": "6.3L Naturally Aspirated V12",
+            "horsepower": 780,
+            "top_speed_kmh": 335,
+            "acceleration_0-100": 2.7
+        },
+        "drivetrain": "Rear-Wheel Drive",
+        "type": "hypercar",
+        "rarity": "legendary",
+        "source": "https://www.apollofmg.com/masterpiece/ie",
+        "verified": true,
+        "image": "",
+        "image_credit": ""
     }
+
 ]
