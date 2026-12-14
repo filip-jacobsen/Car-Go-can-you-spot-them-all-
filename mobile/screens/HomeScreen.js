@@ -46,11 +46,6 @@ export default function HomeScreen({ navigation }) {
         <Text style={{ color: "#fff", fontWeight: "bold" }}>
           {stats ? `${stats.spotted}/${stats.total} spotted (${stats.percent}%)` : status}
         </Text>
-        {stats?.brands.map((b) => (
-          <Text key={b.brand} style={{ color: "#aaa", marginTop: 2 }}>
-            {b.brand}: {b.spotted}/{b.total} ({b.percent}%)
-          </Text>
-        ))}
       </View>
 
       <FlatList
@@ -71,11 +66,11 @@ export default function HomeScreen({ navigation }) {
               {item.image ? (
                 <Image
                   source={{ uri: `${API_URL}/static/cars/${item.image}` }}
-                  style={{ width: "100%", aspectRatio: 16 / 10 }}
+                  style={{ width: "100%", aspectRatio: 16 / 9  }}
                   resizeMode="cover"
                 />
               ) : (
-                <View style={{ width: "100%", aspectRatio: 16 / 10, backgroundColor: "#2a2a2a" }} />
+                <View style={{ width: "100%", aspectRatio: 16 / 9, backgroundColor: "#2a2a2a" }} />
               )}
               {spotted ? (
                 <Ionicons name="checkmark-circle" size={22} color="#4caf50" style={{ position: "absolute", top: 8, right: 8 }} />

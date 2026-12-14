@@ -16,8 +16,10 @@
         "rarity": "legendary",
         "source": "https://www.ultimatespecs.com/car-specs/Porsche/66016/Porsche-918-Spyder-.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Porsche-918-Spyder.jpg",
+        "image_credit": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:2015 Porsche 918 Spyder (71847).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:2015_Porsche_918_Spyder_(71847).jpg"
     },
     {
         "id": "Ferrari-LaFerrari",
@@ -36,8 +38,10 @@
         "rarity": "legendary",
         "source": "https://www.ultimatespecs.com/car-specs/Ferrari/14872/Ferrari-La-Ferrari-F70-F150-HY-KERS-System-963HP.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Ferrari-LaFerrari.jpg",
+        "image_credit": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Ferrari Laferrari Monaco.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Ferrari_Laferrari_Monaco.jpg"
     },
     {
         "id": "McLaren-P1",
@@ -56,8 +60,10 @@
         "rarity": "legendary",
         "source": "https://www.ultimatespecs.com/car-specs/McLaren/139941/McLaren-P1-38-V8.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "McLaren-P1.jpg",
+        "image_credit": "Chelsea Jay, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:2014 McLaren P1 3.8.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:2014_McLaren_P1_3.8.jpg"
     },
     {
         "id": "Bugatti-Chiron",
@@ -76,9 +82,10 @@
         "rarity": "legendary",
         "source": "https://www.ultimatespecs.com/car-specs/Bugatti/105774/Bugatti-Chiron-.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
-
+        "image": "Bugatti-Chiron.jpg",
+        "image_credit": "MrWalkr, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:A Bugatti Chiron.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:A_Bugatti_Chiron.jpg"
     },
     {
         "id": "Bugatti-Veyron-16-4",
@@ -97,8 +104,10 @@
         "rarity": "legendary",
         "source": "https://www.ultimatespecs.com/car-specs/Bugatti/1663/Bugatti-EB-164-Veyron.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Bugatti-Veyron-16-4.jpg",
+        "image_credit": "M 93, CC BY-SA 3.0 de, via Wikimedia Commons",
+        "image_file": "File:Bugatti Veyron 16.4 – Heckansicht (4), 5. April 2012, Düsseldorf.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Heckansicht_(4),_5._April_2012,_D%C3%BCsseldorf.jpg"
     },
     {
         "id": "Chevrolet-Corvette-Stingray",
@@ -117,8 +126,10 @@
         "rarity": "uncommon",
         "source": "https://www.ultimatespecs.com/car-specs/Chevrolet/140934/Chevrolet-Corvette-C8-Stingray-62-V8.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Chevrolet-Corvette-Stingray.jpg",
+        "image_credit": "Ermell, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Prichsenstadt Chevrolet Corvette C8-20230423-RM-164415.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Prichsenstadt_Chevrolet_Corvette_C8-20230423-RM-164415.jpg"
     },
     {
         "id": "Lamborghini-Aventador-SVJ",
@@ -137,8 +148,10 @@
         "rarity": "epic",
         "source": "https://www.ultimatespecs.com/car-specs/Lamborghini/131142/Lamborghini-Aventador-SVJ.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Lamborghini-Aventador-SVJ.jpg",
+        "image_credit": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Lamborghini Aventador SVJ Roadster 3.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Lamborghini_Aventador_SVJ_Roadster_3.jpg"
     },
     {
         "id": "Ferrari-F40",
@@ -157,8 +170,10 @@
         "rarity": "mythical",
         "source": "https://www.ultimatespecs.com/car-specs/Ferrari/17162/Ferrari-F40-.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Ferrari-F40.jpg",
+        "image_credit": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Ferrari F40 monaco 2.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Ferrari_F40_monaco_2.jpg"
     },
     {
         "id": "McLaren-F1",
@@ -177,8 +192,10 @@
         "rarity": "mythical",
         "source": "https://www.ultimatespecs.com/car-specs/McLaren/18418/McLaren-F1-.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "McLaren-F1.jpg",
+        "image_credit": "MrWalkr, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "file:A Silver McLaren F1.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:A_Silver_McLaren_F1.jpg"
     },
     {
         "id": "Koenigsegg-Agera-RS",
@@ -197,8 +214,10 @@
         "rarity": "legendary",
         "source": "https://www.ultimatespecs.com/car-specs/Koenigsegg/71782/Koenigsegg-Agera-RS.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Koenigsegg-Agera-RS.jpg",
+        "image_credit": "Mr.choppers, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:2018 Koenigsegg Agera RS in Blue Carbon Fibre, front left.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:2018_Koenigsegg_Agera_RS_in_Blue_Carbon_Fibre,_front_left.jpg"
     },
     {
         "id": "Aston-Martin-DBS-Superleggera",
@@ -217,8 +236,10 @@
         "rarity": "epic",
         "source": "https://www.ultimatespecs.com/car-specs/Aston-Martin/119535/Aston-Martin-DBS-Superleggera-52-V12.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Aston-Martin-DBS-Superleggera.jpg",
+        "image_credit": "Alexander Migl, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Aston Martin DBS Superleggera Filderstadt 1Y7A4897.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DBS_Superleggera_Filderstadt_1Y7A4897.jpg"
     },
     {
         "id": "Pagani-Huayra-BC",
@@ -237,8 +258,10 @@
         "rarity": "legendary",
         "source": "https://www.pagani.com/huayra-bc/",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Pagani-Huayra-BC.jpg",
+        "image_credit": "R Boed from The Netherlands, CC BY 2.0, via Wikimedia Commons",
+        "image_file": "File:Pagani Huayra Roadster BC (51822022318).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Pagani_Huayra_Roadster_BC_(51822022318).jpg"
     },
     {
         "id": "Lamborghini-Huracan-EVO-Sterrato",
@@ -257,8 +280,10 @@
         "rarity": "epic",
         "source": "https://www.ultimatespecs.com/car-specs/Lamborghini/134108/Lamborghini-Huracan-Evo-Sterrato-.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Lamborghini-Huracan-EVO-Sterrato.jpg",
+        "image_credit": "Michele Borioli, CC BY 2.0, via Wikimedia Commons",
+        "image_file": "File:Goodwood edited-51 (53863134186).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Goodwood_edited-51_(53863134186).jpg"
     },
     {
         "id": "Rimac-Nevera",
@@ -277,8 +302,10 @@
         "rarity": "legendary",
         "source": "https://www.rimac-automobili.com/nevera/",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Rimac-Nevera.jpg",
+        "image_credit": "Calreyn88, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Rimac Nevera (61051).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Rimac_Nevera_(61051).jpg"
     },
     {
         "id": "Toyota-GR-Yaris",
@@ -297,8 +324,10 @@
         "rarity": "uncommon",
         "source": "https://www.ultimatespecs.com/car-specs/Toyota/119544/Toyota-Yaris-GR-GR.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Toyota-GR-Yaris.jpg",
+        "image_credit": "TTTNIS, CC0, via Wikimedia Commons",
+        "image_file": "File:2024 Toyota GR Yaris RZ GR-DAT.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:2024_Toyota_GR_Yaris_RZ_GR-DAT.jpg"
     },
     {
         "id": "Ford-Mustang-Shelby-GT500",
@@ -317,8 +346,10 @@
         "rarity": "rare",
         "source": "https://www.ultimatespecs.com/car-specs/Ford/117237/Ford-Mustang-6-2018-Fastback-Shelby-GT500.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Ford-Mustang-Shelby-GT500.jpg",
+        "image_credit": "Vincent van Zeijst, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Ford Mustang Shelby GT500 (1).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Shelby_GT500_(1).jpg"
     },
     {
         "id": "Nissan-GT-R-Nismo",
@@ -337,11 +368,12 @@
         "rarity": "rare",
         "source": "https://www.ultimatespecs.com/car-specs/Nissan/115540/Nissan-GT-R-Nismo.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Nissan-GT-R-Nismo.jpg",
+        "image_credit": "RocketJohn, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Nissan GTR Nismo 01.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Nissan_GTR_Nismo_01.jpg"
     },
     {
-        
         "id": "Chevrolet-Camaro-ZL1",
         "brand": "Chevrolet",
         "model": "Camaro ZL1",
@@ -358,8 +390,10 @@
         "rarity": "rare",
         "source": "https://fastestlaps.com/models/chevrolet-camaro-zl1-mk-vi",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Chevrolet-Camaro-ZL1.jpg",
+        "image_credit": "OWS Photography, CC BY 4.0, via Wikimedia Commons",
+        "image_file": "File:Chevrolet Camaro ZL1 Convertible (Mk VI) Washington DC Metro Area, USA.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Chevrolet_Camaro_ZL1_Convertible_(Mk_VI)_Washington_DC_Metro_Area,_USA.jpg"
     },
     {
         "id": "Dodge-Challenger-SRT-Hellcat",
@@ -378,8 +412,10 @@
         "rarity": "uncommon",
         "source": "https://www.ultimatespecs.com/car-specs/Dodge/133301/Dodge-Challenger-SRT-2019-Hellcat-Auto.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Dodge-Challenger-SRT-Hellcat.jpg",
+        "image_credit": "Ermell, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Dodge Challenger SRT8 (2015) Hirschaid-20220709-RM-120221.jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Dodge_Challenger_SRT8_(2015)_Hirschaid-20220709-RM-120221.jpg"
     },
     {
         "id": "BMW-M3-G80",
@@ -398,11 +434,12 @@
         "rarity": "uncommon",
         "source": "https://www.ultimatespecs.com/car-specs/BMW/123189/BMW-G80-M3-.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "BMW-M3-G80.jpg",
+        "image_credit": "Damian B Oh, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:BMW G80 M3 Competition M xDrive Sao Paulo Yellow Edition Sao Paulo Yellow (18).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:BMW_G80_M3_Competition_M_xDrive_Sao_Paulo_Yellow_Edition_Sao_Paulo_Yellow_(18).jpg"
     },
     {
-        
         "id": "Audi-RS7-C8",
         "brand": "Audi",
         "model": "RS7",
@@ -419,11 +456,12 @@
         "rarity": "uncommon",
         "source": "https://www.auto-data.net/en/audi-rs7-sportback-c8-4.0-tfsi-v8-600hp-quattro-tiptronic-mild-hybrid-37649",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Audi-RS7-C8.jpg",
+        "image_credit": "OWS Photography, CC BY 4.0, via Wikimedia Commons",
+        "image_file": "File:Audi RS7 (4K8) Washington DC Metro Area, USA (2.1).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Audi_RS7_(4K8)_Washington_DC_Metro_Area,_USA_(2.1).jpg"
     },
     {
-        
         "id": "Mercedes-AMG-G63-W463",
         "brand": "Mercedes-Benz",
         "model": "AMG G-Wagon",
@@ -440,11 +478,12 @@
         "rarity": "uncommon",
         "source": "https://www.ultimatespecs.com/car-specs/Mercedes-Benz/73414/Mercedes-Benz-G-Class-(W463-2016)-63-AMG.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Mercedes-AMG-G63-W463.jpg",
+        "image_credit": "Shadman Samee from Dhaka, Bangladesh, CC BY-SA 2.0, via Wikimedia Commons",
+        "image_file": "File:Mercedes-AMG G63, Bangladesh. (38344622785).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_G63,_Bangladesh._(38344622785).jpg"
     },
     {
-        
         "id": "Land-Rover-Range-Rover-SV-Autobiography",
         "brand": "Land Rover",
         "model": "Range Rover Autobiography",
@@ -461,8 +500,10 @@
         "rarity": "rare",
         "source": "https://www.ultimatespecs.com/car-specs/Land-Rover/111489/Land-Rover-Range-Rover-2018-50-V8-Supercharged-SVAutobiography.html",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Land-Rover-Range-Rover-SV-Autobiography.jpg",
+        "image_credit": "Damian B Oh, CC BY-SA 4.0, via Wikimedia Commons",
+        "image_file": "File:Land Rover Range Rover Autobiography L405 Santorini Black (13).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Autobiography_L405_Santorini_Black_(13).jpg"
     },
     {
         "id": "Apollo-Intensa-Emozione",
@@ -481,8 +522,9 @@
         "rarity": "legendary",
         "source": "https://www.apollofmg.com/masterpiece/ie",
         "verified": true,
-        "image": "",
-        "image_credit": ""
+        "image": "Apollo-Intensa-Emozione.jpg",
+        "image_credit": "Lutz Blohm, CC BY-SA 2.0, via Wikimedia Commons",
+        "image_file": "File:Apollo IE on track 1 (resized).jpg",
+        "image_page": "https://commons.wikimedia.org/wiki/File:Apollo_IE_on_track_1_(resized).jpg"
     }
-
 ]
