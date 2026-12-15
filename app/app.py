@@ -2,6 +2,8 @@ import json
 from pathlib import Path
 from flask import Flask, jsonify, render_template, request
 from stats import calculate_stats
+from sources import build_sources
+from badges import check_badges
 
 app = Flask(__name__)
 
@@ -76,6 +78,29 @@ def find_cities(query, cities, limit=8):
 @app.route("/api/cities")
 def search_cities():
     return jsonify(find_cities(request.args.get("q", ""), CITIES))
+
+
+SOURCES_FILE = Path(__file__).parent.parent / "data" / "sources.json"
+
+@app.route("/api/sources")
+def get_sources():
+    with open(SOURCES_FILE, encoding="utf-8") as f:
+        general = json.load(f)
+        return jsonify(build_sources(load_cars(), general))
+
+
+BADGES_FILE = Path(__file__).parent.parent / "data" / "badges.json"
+
+@app.route("/api/badges", methods=["POST"])
+def get_badges():
+    body = request.get_json(silent=True)
+    if not isinstance(body, dict) or not isinstance(body.get("spots"), list):
+        return jsonify({"error": 'Expected JSON like {"spots": [{"carId": "..."}]}'}), 400
+    if not all(isinstance(s, dict) for s in body["spots"]):
+        return jsonify({"error": "Every spot must be an object"}), 400
+    with open(BADGES_FILE, encoding="utf-8") as f:
+        badges = json.load(f)
+        return jsonify(check_badges(badges, load_cars(), body["spots"]))
      
 
 if __name__ == "__main__":

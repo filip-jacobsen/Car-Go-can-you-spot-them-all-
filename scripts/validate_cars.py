@@ -41,6 +41,9 @@ def validate_cars(cars):
         if car.get("rarity") and car["rarity"] not in RARITIES:
             problems.append(f"{label}: rarity '{car['rarity']}' is not one of {RARITIES}")
 
+        if car.get("image") and not car.get("image_page"):
+            problems.append(f"{label}: has an image but no image_page link")
+
         specs = car.get("specs", {})
         check_range(problems, label, "year", car.get("year"), 1886, 2030)
         check_range(problems, label, "horsepower", specs.get("horsepower"), 1, 3000)

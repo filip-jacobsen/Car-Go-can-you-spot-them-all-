@@ -1,0 +1,14 @@
+[
+  {
+    "name": "GeoNames",
+    "description": "City names and coordinates used in the spot form",
+    "license": "CC BY 4.0",
+    "url": "https://www.geonames.org/"
+  },
+  {
+    "name": "Wikimedia Commons",
+    "description": "Car photos. The author and license of each photo are listed under its car.",
+    "license": "Various open licenses (CC BY, CC BY-SA, CC0)",
+    "url": "https://commons.wikimedia.org/"
+  }
+]

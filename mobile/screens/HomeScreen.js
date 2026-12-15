@@ -48,6 +48,15 @@ export default function HomeScreen({ navigation }) {
         </Text>
       </View>
 
+    <View style={{ flexDirection: "row", gap: 8 }}>
+      <Pressable
+        onPress={() => navigation.navigate("Sources")}
+        style={{ backgroundColor: "#333", paddingVertical: 6, paddingHorizontal: 12, borderRadius: 8 }}
+      >
+        <Text style={{ color: "#fff", fontWeight: "bold" }}>Sources</Text>
+      </Pressable>
+    </View>
+
       <FlatList
         data={cars}
         keyExtractor={(car) => car.id}

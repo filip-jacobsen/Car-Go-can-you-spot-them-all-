@@ -1,15 +1,17 @@
 import { useCallback, useState } from "react";
-import { FlatList, Image, Text, View } from "react-native";
+import { Pressable, FlatList, Image, Text, View } from "react-native";
 import { useFocusEffect } from "@react-navigation/native";
 import { collection, getDocs } from "firebase/firestore";
 import { API_URL } from "../config";
 import { database } from "../firebase";
 import { formatDate } from "../utils/format";
+import { Ionicons } from "@expo/vector-icons";
 
-export default function CollectionScreen() {
+export default function CollectionScreen({ navigation }) {
   const [spots, setSpots] = useState([]);
   const [stats, setStats] = useState(null);
   const [error, setError] = useState(null);
+  const [badges, setBadges] = useState([]);
 
   useFocusEffect(
     useCallback(() => {
@@ -26,6 +28,15 @@ export default function CollectionScreen() {
           });
           if (!r.ok) throw new Error("Stats returned " + r.status);
           setStats(await r.json());
+          const b = await fetch(`${API_URL}/api/badges`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              spots: list.map((s) => ({ carId: s.carId, country: s.location?.country })),
+            }),
+          });
+          if (!b.ok) throw new Error("Badges returned " + b.status);
+          setBadges(await b.json());
         })
         .catch((e) => setError(e.message));
     }, [])
@@ -33,6 +44,13 @@ export default function CollectionScreen() {
 
   const header = (
     <View style={{ padding: 12 }}>
+      <Pressable
+        onPress={() => navigation.navigate("Map")}
+        style={{ backgroundColor: "#2e7d32", padding: 10, borderRadius: 8, marginBottom: 10, alignItems: "center" }}
+      >
+        <Text style={{ color: "#fff", fontWeight: "bold" }}>View on map</Text>
+      </Pressable>
+      
       {error ? <Text style={{ color: "#f66" }}>{error}</Text> : null}
       {stats ? (
         <>
@@ -46,7 +64,31 @@ export default function CollectionScreen() {
           ))}
         </>
       ) : null}
-      {/* future badges go here: */}
+      {badges.length ? (
+  <View style={{ marginTop: 16 }}>
+    <Text style={{ color: "#fff", fontSize: 18, fontWeight: "bold", marginBottom: 8 }}>
+      Badges ({badges.filter((b) => b.unlocked).length}/{badges.length})
+    </Text>
+    {badges.map((b) => (
+      <View
+        key={b.id}
+        style={{
+          flexDirection: "row", alignItems: "center", gap: 10, padding: 10, marginBottom: 8,
+          borderRadius: 10, backgroundColor: "#1e1e1e",
+          borderWidth: 2, borderColor: b.unlocked ? "#d4af37" : "#333",
+          opacity: b.unlocked ? 1 : 0.6,
+        }}
+      >
+        <Ionicons name={b.unlocked ? "trophy" : "lock-closed"} size={24} color={b.unlocked ? "#d4af37" : "#777"} />
+        <View style={{ flex: 1 }}>
+          <Text style={{ color: "#fff", fontWeight: "bold" }}>{b.name}</Text>
+          <Text style={{ color: "#aaa", fontSize: 12 }}>{b.description}</Text>
+        </View>
+        <Text style={{ color: b.unlocked ? "#d4af37" : "#aaa" }}>{b.current}/{b.target}</Text>
+      </View>
+    ))}
+  </View>
+) : null}
     </View>
   );
 

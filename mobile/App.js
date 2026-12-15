@@ -6,6 +6,8 @@ import { Ionicons } from "@expo/vector-icons";
 import HomeScreen from "./screens/HomeScreen";
 import DetailScreen from "./screens/DetailScreen";
 import CollectionScreen from "./screens/CollectionScreen";
+import SourcesScreen from "./screens/SourcesScreen";
+import MapScreen from "./screens/MapScreen";
 
 const Stack = createNativeStackNavigator();
 
@@ -33,6 +35,8 @@ export default function App() {
         />
         <Stack.Screen name="CarDetail" component={DetailScreen} options={{ title: "Car Details" }} />
         <Stack.Screen name="Collection" component={CollectionScreen} options={{ title: "My Collection" }} />
+        <Stack.Screen name="Sources" component={SourcesScreen} options={{ title: "sources"}} />
+        <Stack.Screen name="Map" component={MapScreen} options={{ title: "Spot map" }} />
       </Stack.Navigator>
     </NavigationContainer>
   );

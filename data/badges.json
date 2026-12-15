@@ -1,0 +1,114 @@
+[
+  {
+    "id": "starting-somewhere",
+    "name": "You gotta start somewhere",
+    "description": "Spot any car worth over $25,000",
+    "rule": "price_over",
+    "value": 25000
+  },
+  {
+    "id": "moving-up",
+    "name": "Moving up I see",
+    "description": "Spot any car worth over $100,000",
+    "rule": "price_over",
+    "value": 100000
+  },
+  {
+    "id": "halfway-there",
+    "name": "Halfway now, keep going",
+    "description": "Spot any car worth over $500,000",
+    "rule": "price_over",
+    "value": 500000
+  },
+  {
+    "id": "million-club",
+    "name": "Million Dollar Club",
+    "description": "Spot any car worth over $1,000,000",
+    "rule": "price_over",
+    "value": 1000000
+  },  
+  {
+    "id": "real-deal",
+    "name": "Reaching for the stars",
+    "description": "Spot any car worth over $5,000,000",
+    "rule": "price_over",
+    "value": 5000000
+  },
+  {
+    "id": "world-tour",
+    "name": "World Tour",
+    "description": "Spot cars in 3 different countries",
+    "rule": "countries_at_least",
+    "value": 3
+  },
+  {
+    "id": "holy-trinity",
+    "name": "The Holy Trinity",
+    "description": "Spot the LaFerrari, McLaren P1 and Porsche 918 Spyder",
+    "rule": "requires_all",
+    "requires": ["Ferrari-LaFerrari", "McLaren-P1", "Porsche-918-Spyder"]
+  },
+  {
+    "id": "american-muscle",
+    "name": "American Muscle",
+    "description": "Spot the Camaro ZL1, Challenger Hellcat and Shelby GT500",
+    "rule": "requires_all",
+    "requires": ["Chevrolet-Camaro-ZL1", "Dodge-Challenger-SRT-Hellcat", "Ford-Mustang-Shelby-GT500"]
+  },
+  {
+    "id": "developer-favorite",
+    "name": "Developer's favorite car",
+    "description": "Spot my favorite car, good luck hunting!",
+    "rule": "requires_all",
+    "requires": ["Apollo-Intensa-Emozione"]
+  },
+  {
+    "id": "brand-loyal",
+    "name": "Brand Loyal",
+    "description": "Spot 2 cars from the same brand",
+    "rule": "same_brand_at_least",
+    "value": 2
+  },
+  {
+    "id": "stone-grey",
+    "name": "Stone is grey",
+    "description": "Spot a common car",
+    "rule": "rarity_is",
+    "value": "common"
+  },
+  {
+    "id": "grass-green",
+    "name": "Grass is green",
+    "description": "Spot an uncommon car",
+    "rule": "rarity_is",
+    "value": "uncommon"
+  },
+  {
+    "id": "sea-blue",
+    "name": "Sea is blue",
+    "description": "Spot a rare car",
+    "rule": "rarity_is",
+    "value": "rare"
+  },
+  {
+    "id": "amethyst-purple",
+    "name": "Amethyst is purple",
+    "description": "Spot an epic car",
+    "rule": "rarity_is",
+    "value": "epic"
+  },
+  {
+    "id": "winning-gold",
+    "name": "Feels good winning, doesn't it?",
+    "description": "Spot a legendary car",
+    "rule": "rarity_is",
+    "value": "legendary"
+  },
+  {
+    "id": "mythical-sighting",
+    "name": "Unicorn",
+    "description": "Spot a mythical car",
+    "rule": "rarity_is",
+    "value": "mythical"
+  }
+]
