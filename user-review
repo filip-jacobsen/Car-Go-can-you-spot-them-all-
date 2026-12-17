@@ -1,0 +1,18 @@
+Comments about app:
+- Would like date/time and location to be automatically suggest / set after uploading photo (i presume by capturing the metadata if the phone being used is an iphone) so that you dont have to "remember" what date the photo was taken or where it was taken from.
+
+- use it without wifi. the only way to use the app, is to run it through npx expo, and have the expo app on your phone, and they have to be connected to the same wifi for it to work, and the app being very much self sufficient (no online or connection needed) it seemed arbitrary for the user to need wifi connection for an app that doesnt serve anything server related.
+
+- thought the pictures were very cool of the cars, and the detail page was a nice addition
+
+- not much was said about the sources page, its more for people who are interest in learning more i suppose, however the average user might never even go through the list and read some of it
+
+- when you choose a city in the form when spotting a car, and you search cop for example, copenhagen comes up. you have to press it once for the keyboard to go away, and then again to actually choose the city. would be nice if the city was chosen after the first click, rather than having to hide the keyboard first.
+
+- Thought the map feature was very interesting! however there is no one stopping you from lying about where the photo was taken, so you could put it anywhere technically.
+
+- The badges had a trophy on the left that would unlock when badge has been completed, which was a cool addition. and they seemed very straight forward (the conditions / requirements of the badges to unlock) And thought the overall stats of each brand was a nice way of keeping track later on when more cars are added.
+
+- parts of the picture that you choose gets cut out, so that there is space for text aswell, which can lead to some unfortunate angles where its hard to depict which car someone has found, based off their own photo as its been cropped out, or not in the center.
+
+- same with lying about location, besides not being able to put the date in the future, you can go as far back as possible, my friend was able to set it to the year 1. perhaps something can be done so for each spot, it reads the production date of the car, and greys out any date earlier than the year it came out, as its impossible to spot it before its manufactured. however this would require a dynamic date time picker, since every cars production date is different.
